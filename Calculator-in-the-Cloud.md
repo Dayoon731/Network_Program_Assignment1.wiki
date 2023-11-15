@@ -194,3 +194,23 @@ public class CalculatorClient {
     }
 }
 ```
+
+## Output (screenshots)
+* **ADD 10 20**
+
+![image](https://github.com/Dayoon731/Network_Program_Assignment1/assets/112797078/b08924af-9b46-43c5-834a-1dc6f952f95f)
+
+* **DIV 25 0**
+
+![image](https://github.com/Dayoon731/Network_Program_Assignment1/assets/112797078/c5f50527-aa0b-43e4-a210-7a08e2754ac3)
+
+* **MIN 5 2 1**
+
+![image](https://github.com/Dayoon731/Network_Program_Assignment1/assets/112797078/bb9bd0cb-3464-4eaa-b1f2-daec7deaa9ab)
+
+* **Server**
+
+![image](https://github.com/Dayoon731/Network_Program_Assignment1/assets/112797078/8a3986dc-52d7-45c7-b97a-1067249b99ce)
+
+
+
